@@ -1,0 +1,15 @@
+command: ["python", "-m", "server.app"]
+
+env:
+  - name: DATABRICKS_HOST
+    value_from: workspace
+  - name: DATABRICKS_APP_PORT
+    value_from: app_port
+  - name: DATA_WORLD_API_BASE
+    value: "https://api.data.world/v0"
+  - name: DATA_WORLD_TOKEN
+    valueFrom: data_world_token
+  - name: GLOSSARY_OWNER
+    value: "srikarpasumarthy"
+  - name: GLOSSARY_DATASET
+    value: "business-glossary"
